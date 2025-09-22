@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creative Agency</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<header id="header">
+  <nav>
+    <div class="logo">CreativeAgency</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#plans">Plans</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-content">
+    <img src="assets/header_image2.png" alt="hero_logo">
+    <h1>Build Your Digital Future</h1>
+    <p>We create modern web experiences that grow your business.</p>
+    <button onclick="scrollToSection('#about')">Learn More</button>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>About Us</h2>
+  <div class="about-container">
+    <img src="assets/header_image2.png" alt="Team">
+    <p>Creative Agency blends strategy, design, and technology to deliver cutting-edge solutions for your brand. We focus on creativity, usability, and growth.</p>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="service-filters">
+    <button data-filter="all" class="active">All</button>
+    <button data-filter="design">Design</button>
+    <button data-filter="branding">Branding</button>
+    <button data-filter="marketing">Marketing</button>
+  </div>
+  <div class="services-grid">
+    <div class="service-card" data-category="design">
+      <div class="icon">🎨</div>
+      <h3>Web Design</h3>
+      <p>Responsive and modern web design tailored to your brand identity.</p>
+    </div>
+    <div class="service-card" data-category="branding">
+      <div class="icon">🚀</div>
+      <h3>Branding</h3>
+      <p>Logo, typography, and brand identity creation to stand out.</p>
+    </div>
+    <div class="service-card" data-category="marketing">
+      <div class="icon">📈</div>
+      <h3>Digital Marketing</h3>
+      <p>SEO, social media campaigns, and strategies to grow your audience.</p>
+    </div>
+    <div class="service-card" data-category="design">
+      <div class="icon">💻</div>
+      <h3>UI/UX Design</h3>
+      <p>User-centered design for web and mobile applications.</p>
+    </div>
+    <div class="service-card" data-category="marketing">
+      <div class="icon">📊</div>
+      <h3>Analytics</h3>
+      <p>Data-driven insights to optimize your business performance.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PLANS -->
+<section id="plans">
+  <h2>Pricing Plans</h2>
+  <div class="plans-grid">
+    <div class="plan-card">
+      <h3>Starter</h3>
+      <p class="price">$299<span>/month</span></p>
+      <ul>
+        <li>3-page website</li>
+        <li>Basic branding</li>
+        <li>Email support</li>
+      </ul>
+      <button class="select-plan">Choose Plan</button>
+    </div>
+    <div class="plan-card popular">
+      <h3>Professional</h3>
+      <p class="price">$599<span>/month</span></p>
+      <ul>
+        <li>Custom multi-page website</li>
+        <li>Advanced branding</li>
+        <li>Priority support</li>
+        <li>Monthly analytics</li>
+      </ul>
+      <button class="select-plan">Choose Plan</button>
+    </div>
+    <div class="plan-card">
+      <h3>Enterprise</h3>
+      <p class="price">$999<span>/month</span></p>
+      <ul>
+        <li>Full-featured website</li>
+        <li>Complete branding & marketing</li>
+        <li>Dedicated support</li>
+        <li>Detailed monthly analytics</li>
+      </ul>
+      <button class="select-plan">Choose Plan</button>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact Us</h2>
+  <form>
+    <input type="text" placeholder="Name" required>
+    <input type="email" placeholder="Email" required>
+    <textarea placeholder="Your message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 Ahmad Alajlouni</p>
+  <a href="www.linkedin.com/in/ahmad-alajlouni-1ab9a820a">Linkedin</a>
+  <a href="https://github.com/ahmadajlouni3">Github</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
